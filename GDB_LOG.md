@@ -19,7 +19,7 @@ The hands I expect to be wrong are:
     AAA(correct value shuld be 13)
 ### Build and run
 
-```
+
 cmake -S . -B build
 cmake --build build --target hand_bug
 ./build/hand_bug
