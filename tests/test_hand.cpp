@@ -165,3 +165,29 @@ TEST(HandBustTest, OverTwentyOneIsBust) {
 // OPERATORS_NOTES.md. Work out the expected value from the rules, not from what
 // your code prints. The soft hands are the ones that catch mistakes: an ace
 // that counts 11 and later has to count 1, and hands with more than one ace.
+
+TEST(HandValueTest, AceAceNineIsTwentyOne)
+{
+    EXPECT_EQ(hand_from("A A 9").value(), 21);
+}
+
+TEST(HandValueTest, AceSixFiveIsTwelve)
+{
+    EXPECT_EQ(hand_from("A 6 5").value(), 12);
+}
+
+TEST(HandValueTest, ThreeAcesIsThirteen)
+{
+    EXPECT_EQ(hand_from("A A A").value(), 13);
+}
+
+TEST(HandValueTest, TenFiveSixIsTwentyOne)
+{
+    EXPECT_EQ(hand_from("T 5 6").value(), 21);
+}
+
+TEST(HandBustTest, KingQueenFiveIsBust)
+{
+    EXPECT_EQ(hand_from("K Q 5").value(), 25);
+    EXPECT_TRUE(hand_from("K Q 5").is_bust());
+}
