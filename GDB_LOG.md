@@ -10,6 +10,13 @@ Partner name:
 
 Before running `hand_bug`, which hands from the Aces Table do you expect it to get wrong, and why?
 
+I expect the bug to affect hands with mulitple aces or soft hands because thosenhands require an ace to sometimes count as 11 and sometimes count as 1.
+
+The hands I expect to be wrong are: 
+
+    AA9(correct value should be 21)
+    A65(correct value should be 12)
+    AAA(correct value shuld be 13)
 ### Build and run
 
 ```
